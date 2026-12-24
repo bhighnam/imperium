@@ -15,4 +15,8 @@ Imperium bridges that gap to provide turn key cloud agnostic solution for deploy
 * Harvester
 * Argo Workflow
 * n8n
-* open source AI models( ie. Gemma )
+* open source AI models( i.e. Gemma )
+
+# Architecture
+
+Under construction
