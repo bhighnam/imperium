@@ -6,4 +6,4 @@ automate cluster provisioning application based on predefined templates
 
 There is a need for project teams that need a quick turn on deploying data engineering pipelines and/or deploying modern full stack applications.
 
-Imperium bridges that gap to provide turn key cloud agnotics solutions for deployiing into the envirionment
+Imperium bridges that gap to provide turn key cloud agnostic solution for deployiing into the envirionment
